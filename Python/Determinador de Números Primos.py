@@ -16,4 +16,4 @@ while True:
     if primo:
         print(f'{n} é Primo.\n')
     else:
-        print(f'{n} não é primo.\n')
+        print(f'{n} é Composto.\n')

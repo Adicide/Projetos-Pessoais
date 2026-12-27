@@ -1,4 +1,4 @@
-# Projetos-Pessoais
+# Projetos Pessoais
 Olá, caro leitor! Seja bem vindo ao meu repositório de **Projetos Pessoais**.
 
 ## 📦 O que colocarei aqui?
